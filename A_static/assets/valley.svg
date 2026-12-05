@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" role="img" aria-label="Долина гейзеров">
+<rect width="680" height="400" fill="#d7e9d8"/>
+<circle cx="570" cy="65" r="34" fill="#fff4d2" opacity=".8"/>
+<path d="M0 260 L150 100 260 250 390 75 540 245 680 130 V400 H0Z" fill="#548b76"/><path d="M0 300 Q150 265 300 305 T680 290 V400 H0Z" fill="#386c61"/><ellipse cx="330" cy="310" rx="85" ry="22" fill="#a8d6ce"/><path d="M300 295 Q275 245 310 210 Q320 180 330 150 Q340 190 355 215 Q385 255 360 295Z" fill="#f7fbf5" opacity=".85"/><path d="M430 300 Q415 270 435 250 Q450 230 455 205 Q475 250 480 270 Q490 290 475 300Z" fill="#f7fbf5" opacity=".7"/>
+</svg>

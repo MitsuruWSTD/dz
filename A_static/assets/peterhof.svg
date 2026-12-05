@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" role="img" aria-label="Петергоф">
+<rect width="680" height="400" fill="#e8e1ce"/>
+<circle cx="570" cy="65" r="34" fill="#fff4d2" opacity=".8"/>
+<rect y="260" width="680" height="140" fill="#8ab9a5"/><rect x="190" y="115" width="300" height="145" fill="#e7c77e"/><path d="M170 115 H510 L480 85 H200Z" fill="#bd9b54"/><rect x="225" y="150" width="45" height="110" fill="#f5edda"/><rect x="315" y="150" width="45" height="110" fill="#f5edda"/><rect x="405" y="150" width="45" height="110" fill="#f5edda"/><path d="M340 260 Q300 205 340 170 Q380 205 340 260Z" fill="#4d9ca0"/><path d="M330 260 L350 260 340 305Z" fill="#d6b25e"/>
+</svg>

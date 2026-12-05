@@ -1,27 +1,32 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>Вход</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход — МирМест</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Страница входа</h1>
-
-  <nav>
-    <a href="index.html">Главная</a> |
-    <a href="register.html">Регистрация</a>
-  </nav>
-
-  <form id="login-form" action="#" method="post">
-    <div>
-      <label for="login-email">Email:</label>
-      <input type="email" id="login-email" name="login-email" required>
-    </div>
-    <div>
-      <label for="login-password">Пароль:</label>
-      <input type="password" id="login-password" name="login-password" required>
-    </div>
-    <button type="submit" id="login-submit">Войти</button>
-  </form>
+  <header class="site-header container">
+    <a class="logo" href="index.html">МИР<span>МЕСТ</span></a>
+    <nav class="desktop-nav" aria-label="Навигация"><a href="index.html">Главная</a><a href="register.html">Регистрация</a><a href="catalog.html">Каталог</a></nav>
+    <input class="nav-toggle" type="checkbox" id="menu-toggle">
+    <label class="menu-label" for="menu-toggle">☰ Меню</label>
+    <nav class="mobile-nav" aria-label="Мобильная навигация"><a href="index.html">Главная</a><a href="register.html">Регистрация</a><a href="catalog.html">Каталог</a></nav>
+  </header>
+  <main class="container narrow">
+    <section class="form-panel">
+      <p class="eyebrow">С возвращением</p>
+      <h1>Вход в аккаунт</h1>
+      <p class="muted">Заполни поля, чтобы продолжить.</p>
+      <form id="login-form" action="#" method="post">
+        <div class="form-field"><label for="login-email">Электронная почта</label><input id="login-email" name="email" type="email" autocomplete="email" required placeholder="name@example.com"></div>
+        <div class="form-field"><label for="login-password">Пароль</label><input id="login-password" name="password" type="password" autocomplete="current-password" required placeholder="Твой пароль"></div>
+        <button id="login-submit" class="full-button" type="submit">Войти</button>
+      </form>
+      <p class="form-note">Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container"><span>Учебный проект · МирМест</span><a href="index.html">На главную ↑</a></div></footer>
 </body>
 </html>

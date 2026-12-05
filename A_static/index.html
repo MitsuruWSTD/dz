@@ -1,67 +1,78 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>Главная</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мир достопримечательностей — Главная</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Главная страница</h1>
-  <nav>
-    <a href="login.html">Вход</a> |
-    <a href="register.html">Регистрация</a>
-  </nav>
-</body>
-<header>
-    <img id="logo" src="logo.png" alt="Логотип" width="100">
-    <nav id="main-nav">
-      <a id="nav-login" href="login.html">Вход</a> |
-      <a id="nav-register" href="register.html">Регистрация</a> |
+  <header class="site-header container">
+    <a class="logo" id="logo" href="index.html">МИР<span>МЕСТ</span></a>
+    <nav id="main-nav" class="desktop-nav" aria-label="Главная навигация">
+      <a id="nav-login" href="login.html">Вход</a>
+      <a id="nav-register" href="register.html">Регистрация</a>
       <a id="nav-catalog" href="catalog.html">Каталог</a>
+    </nav>
+    <input class="nav-toggle" type="checkbox" id="menu-toggle">
+    <label class="menu-label" for="menu-toggle">☰ Меню</label>
+    <nav class="mobile-nav" aria-label="Мобильная навигация">
+      <a href="index.html">Главная</a>
+      <a href="login.html">Вход</a>
+      <a href="register.html">Регистрация</a>
+      <a href="catalog.html">Каталог</a>
     </nav>
   </header>
 
-  <section id="search-section">
-    <input id="search-input" type="text" placeholder="Поиск...">
-    <button id="search-button">Найти</button>
-  </section>
-<section id="popular-section">
-  <h2>Популярные достопримечательности</h2>
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">Открывай новое</p>
+      <h1>Интересные места России и мира</h1>
+      <p>Короткий путеводитель по известным природным и историческим достопримечательностям.</p>
+    </section>
 
-  <div class="landmark-card">
-    <img src="img/landmark1.jpg" alt="Достопримечательность 1" width="200">
-    <h3>Название 1</h3>
-    <p>Категория: Музей</p>
-    <a href="landmark.html">Подробнее</a>
-  </div>
+    <section id="search-section" class="search-panel">
+      <h2>Найти место</h2>
+      <form action="catalog.html" method="get" class="search-form">
+        <label class="visually-hidden" for="search-input">Название достопримечательности</label>
+        <input id="search-input" name="q" type="search" placeholder="Например, Байкал">
+        <button id="search-button" type="submit">Искать</button>
+      </form>
+    </section>
 
-  <div class="landmark-card">
-    <img src="img/landmark2.jpg" alt="Достопримечательность 2" width="200">
-    <h3>Название 2</h3>
-    <p>Категория: Парк</p>
-    <a href="landmark.html">Подробнее</a>
-  </div>
+    <section id="popular-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Популярное</p>
+          <h2>Пять мест, которые стоит увидеть</h2>
+        </div>
+        <a class="text-link" href="catalog.html">Весь каталог →</a>
+      </div>
+      <div class="cards">
+        <article class="landmark-card">
+          <img src="assets/baikal.svg" alt="Иллюстрация озера Байкал">
+          <div class="card-content"><span class="category">Природа</span><h3>Озеро Байкал</h3><a href="landmark.html">Подробнее</a></div>
+        </article>
+        <article class="landmark-card">
+          <img src="assets/red-square.svg" alt="Иллюстрация Красной площади">
+          <div class="card-content"><span class="category">Архитектура</span><h3>Красная площадь</h3><a href="landmark.html">Подробнее</a></div>
+        </article>
+        <article class="landmark-card">
+          <img src="assets/elbrus.svg" alt="Иллюстрация горы Эльбрус">
+          <div class="card-content"><span class="category">Горы</span><h3>Эльбрус</h3><a href="landmark.html">Подробнее</a></div>
+        </article>
+        <article class="landmark-card">
+          <img src="assets/peterhof.svg" alt="Иллюстрация Петергофа">
+          <div class="card-content"><span class="category">История</span><h3>Петергоф</h3><a href="landmark.html">Подробнее</a></div>
+        </article>
+        <article class="landmark-card">
+          <img src="assets/valley.svg" alt="Иллюстрация долины гейзеров">
+          <div class="card-content"><span class="category">Природа</span><h3>Долина гейзеров</h3><a href="landmark.html">Подробнее</a></div>
+        </article>
+      </div>
+    </section>
+  </main>
 
-  <div class="landmark-card">
-    <img src="img/landmark3.jpg" alt="Достопримечательность 3" width="200">
-    <h3>Название 3</h3>
-    <p>Категория: Памятник</p>
-    <a href="landmark.html">Подробнее</a>
-  </div>
-
-  <div class="landmark-card">
-    <img src="img/landmark4.jpg" alt="Достопримечательность 4" width="200">
-    <h3>Название 4</h3>
-    <p>Категория: Театр</p>
-    <a href="landmark.html">Подробнее</a>
-  </div>
-
-  <div class="landmark-card">
-    <img src="img/landmark5.jpg" alt="Достопримечательность 5" width="200">
-    <h3>Название 5</h3>
-    <p>Категория: Галерея</p>
-    <a href="landmark.html">Подробнее</a>
-  </div>
-</section>
-   
+  <footer class="site-footer"><div class="container"><span>Учебный проект · HTML, CSS и PHP</span><a href="index.html">На главную ↑</a></div></footer>
 </body>
 </html>

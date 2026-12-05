@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" role="img" aria-label="Озеро Байкал">
+<rect width="680" height="400" fill="#c9e8ed"/>
+<circle cx="570" cy="65" r="34" fill="#fff4d2" opacity=".8"/>
+<path d="M0 205 Q90 175 170 205 T340 205 T680 205 V400 H0Z" fill="#2c91a8"/><path d="M0 260 Q130 230 250 260 T500 260 T680 250 V400 H0Z" fill="#176b85"/><path d="M0 160 L130 65 230 160 330 45 470 165 560 85 680 170Z" fill="#f5fbfa"/><path d="M0 190 L130 95 230 190 330 75 470 195 560 115 680 200" fill="none" stroke="#6ca9b1" stroke-width="8"/>
+</svg>

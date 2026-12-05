@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" role="img" aria-label="Эльбрус">
+<rect width="680" height="400" fill="#dcecf2"/>
+<circle cx="570" cy="65" r="34" fill="#fff4d2" opacity=".8"/>
+<path d="M0 320 L150 105 250 235 390 55 560 270 680 130 V400 H0Z" fill="#527f9b"/><path d="M95 185 L150 105 205 180 165 165 150 145 130 175Z" fill="#fff"/><path d="M300 185 L390 55 490 185 430 160 390 105 355 160Z" fill="#fff"/><path d="M0 330 Q160 285 300 330 T680 320 V400 H0Z" fill="#315d76"/>
+</svg>

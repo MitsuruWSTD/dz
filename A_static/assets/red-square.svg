@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" role="img" aria-label="Красная площадь">
+<rect width="680" height="400" fill="#f3d8c5"/>
+<circle cx="570" cy="65" r="34" fill="#fff4d2" opacity=".8"/>
+<rect x="0" y="230" width="680" height="170" fill="#c98a69"/><path d="M150 230 V130 H220 V95 H270 V130 H330 V230Z" fill="#b84e3d"/><path d="M175 130 Q210 35 245 130Z" fill="#3f8c78"/><path d="M365 230 V100 H430 V65 H475 V100 H535 V230Z" fill="#d5a35e"/><path d="M385 100 Q450 5 515 100Z" fill="#438b78"/><path d="M0 260 H680" stroke="#f6e6d9" stroke-width="8"/>
+</svg>

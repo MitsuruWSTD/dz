@@ -1,42 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>Регистрация</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация — МирМест</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Страница регистрации</h1>
-  <nav>
-    <a href="index.html">Главная</a> |
-    <a href="login.html">Вход</a>
-  </nav>
-  <form id="register-form" action="#" method="post">
-    <div>
-      <label for="reg-email">Email:</label>
-      <input type="email" id="reg-email" name="reg-email" required>
-    </div>
-    <div>
-      <label for="reg-lastname">Фамилия:</label>
-      <input type="text" id="reg-lastname" name="reg-lastname" required>
-    </div>
-    <div>
-      <label for="reg-firstname">Имя:</label>
-      <input type="text" id="reg-firstname" name="reg-firstname" required>
-    </div>
-    <div>
-      <label for="reg-password">Пароль:</label>
-      <input type="password" id="reg-password" name="reg-password" required>
-    </div>
-    <div>
-      <label for="reg-password-confirm">Подтвердите пароль:</label>
-      <input type="password" id="reg-password-confirm" name="reg-password-confirm" required>
-    </div>
-    <div>
-      <input type="checkbox" id="reg-consent" name="reg-consent" required>
-      <label for="reg-consent">Согласен с условиями</label>
-    </div>
-    <button type="submit" id="reg-submit">Зарегистрироваться</button>
-  </form>
-  <nav><a href="index.html">На главную</a> | <a href="login.html">Вход</a></nav>
+  <header class="site-header container">
+    <a class="logo" href="index.html">МИР<span>МЕСТ</span></a>
+    <nav class="desktop-nav" aria-label="Навигация"><a href="index.html">Главная</a><a href="login.html">Вход</a><a href="catalog.html">Каталог</a></nav>
+    <input class="nav-toggle" type="checkbox" id="menu-toggle">
+    <label class="menu-label" for="menu-toggle">☰ Меню</label>
+    <nav class="mobile-nav" aria-label="Мобильная навигация"><a href="index.html">Главная</a><a href="login.html">Вход</a><a href="catalog.html">Каталог</a></nav>
+  </header>
+  <main class="container narrow">
+    <section class="form-panel">
+      <p class="eyebrow">Присоединяйся</p>
+      <h1>Создать аккаунт</h1>
+      <form id="register-form" action="#" method="post">
+        <div class="form-field"><label for="reg-email">Электронная почта</label><input id="reg-email" name="email" type="email" autocomplete="email" required placeholder="name@example.com"></div>
+        <div class="form-field"><label for="reg-lastname">Фамилия</label><input id="reg-lastname" name="lastname" type="text" autocomplete="family-name" required></div>
+        <div class="form-field"><label for="reg-firstname">Имя</label><input id="reg-firstname" name="firstname" type="text" autocomplete="given-name" required></div>
+        <div class="form-field"><label for="reg-password">Пароль</label><input id="reg-password" name="password" type="password" autocomplete="new-password" required></div>
+        <div class="form-field"><label for="reg-password-confirm">Повтори пароль</label><input id="reg-password-confirm" name="password_confirm" type="password" autocomplete="new-password" required></div>
+        <div class="checkbox-field"><input id="reg-consent" name="consent" type="checkbox" value="yes" required><label for="reg-consent">Я согласен(на) с условиями учебного проекта</label></div>
+        <button id="reg-submit" class="full-button" type="submit">Зарегистрироваться</button>
+      </form>
+      <p class="form-note">Уже есть аккаунт? <a href="login.html">Войти</a></p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container"><span>Учебный проект · МирМест</span><a href="index.html">На главную ↑</a></div></footer>
 </body>
 </html>
